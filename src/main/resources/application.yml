@@ -1,0 +1,10 @@
+server:
+  port: 9999
+spring:
+  webflux:
+    base-path: /agent
+
+logging:
+  level:
+    io:
+      agentscope: INFO
